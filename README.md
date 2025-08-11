@@ -1,2 +1,16 @@
-# e-commerce
-🌍 Shop globally with International Group! 🛍️ Fast, secure &amp; seamless e-commerce app built with Flutter. 📱 Fashion, electronics, home goods &amp; more. 💳 Safe payments, 🚚 real-time tracking, 💬 24/7 support. 🎁 Daily deals &amp; personalized picks! 🌟 Download now &amp; shop the world in one tap! 🌐✨ #GlobalShopping #InternationalGroup
+# shopppp
+
+A new Flutter project.
+
+## Getting Started
+
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
